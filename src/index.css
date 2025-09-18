@@ -1,0 +1,267 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    font-family: 'Inter', sans-serif;
+  }
+  
+  .font-ar {
+    font-family: 'Noto Sans Arabic', sans-serif;
+  }
+  
+  .font-en {
+    font-family: 'Inter', sans-serif;
+  }
+}
+
+@layer utilities {
+  /* Neumorphism Shadow Utilities */
+  .shadow-neumorphic {
+    box-shadow: 8px 8px 16px #d1d5db, -8px -8px 16px #ffffff;
+  }
+  
+  .shadow-neumorphic-hover {
+    box-shadow: 12px 12px 24px #d1d5db, -12px -12px 24px #ffffff;
+  }
+  
+  .shadow-neumorphic-pressed {
+    box-shadow: 4px 4px 8px #d1d5db, -4px -4px 8px #ffffff;
+  }
+  
+  .shadow-neumorphic-inset {
+    box-shadow: inset 4px 4px 8px #d1d5db, inset -4px -4px 8px #ffffff;
+  }
+  
+  .shadow-neumorphic-light {
+    box-shadow: 6px 6px 12px #e5e7eb, -6px -6px 12px #ffffff;
+  }
+  
+  .shadow-neumorphic-light-pressed {
+    box-shadow: 3px 3px 6px #e5e7eb, -3px -3px 6px #ffffff;
+  }
+  
+  .shadow-neumorphic-light-inset {
+    box-shadow: inset 3px 3px 6px #e5e7eb, inset -3px -3px 6px #ffffff;
+  }
+  
+  .shadow-neumorphic-green {
+    box-shadow: 6px 6px 12px #d1fae5, -6px -6px 12px #ffffff;
+  }
+  
+  .shadow-neumorphic-green-pressed {
+    box-shadow: 3px 3px 6px #d1fae5, -3px -3px 6px #ffffff;
+  }
+  
+  .shadow-neumorphic-green-inset {
+    box-shadow: inset 3px 3px 6px #d1fae5, inset -3px -3px 6px #ffffff;
+  }
+  
+  .shadow-neumorphic-red {
+    box-shadow: 6px 6px 12px #fecaca, -6px -6px 12px #ffffff;
+  }
+  
+  .shadow-neumorphic-red-pressed {
+    box-shadow: 3px 3px 6px #fecaca, -3px -3px 6px #ffffff;
+  }
+  
+  .shadow-neumorphic-red-inset {
+    box-shadow: inset 3px 3px 6px #fecaca, inset -3px -3px 6px #ffffff;
+  }
+
+  /* Text clamp utility */
+  .line-clamp-2 {
+    overflow: hidden;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+  }
+
+  /* Hero Section Animations */
+  .hero-slide-enter {
+    opacity: 0;
+    transform: translateX(100%);
+  }
+  
+  .hero-slide-enter-active {
+    opacity: 1;
+    transform: translateX(0);
+    transition: opacity 1000ms ease-in-out, transform 1000ms ease-in-out;
+  }
+  
+  .hero-slide-exit {
+    opacity: 1;
+    transform: translateX(0);
+  }
+  
+  .hero-slide-exit-active {
+    opacity: 0;
+    transform: translateX(-100%);
+    transition: opacity 1000ms ease-in-out, transform 1000ms ease-in-out;
+  }
+
+  /* Gradient Backgrounds */
+  .gradient-fruit {
+    background: linear-gradient(135deg, #ff9a56 0%, #ffad56 100%);
+  }
+  
+  .gradient-electronics {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  }
+  
+  .gradient-fashion {
+    background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+  }
+
+  /* Floating Animation */
+  .float {
+    animation: float 6s ease-in-out infinite;
+  }
+  
+  @keyframes float {
+    0%, 100% {
+      transform: translateY(0px);
+    }
+    50% {
+      transform: translateY(-20px);
+    }
+  }
+
+  /* Pulse Animation */
+  .pulse-slow {
+    animation: pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  }
+}
+
+/* Dark mode neumorphism (for future implementation) */
+.dark {
+  --neumorphic-bg: #374151;
+  --neumorphic-shadow-dark: #1f2937;
+  --neumorphic-shadow-light: #4b5563;
+}
+
+.dark {
+  background-color: #1f2937;
+  color: #f9fafb;
+}
+
+.dark body {
+  background-color: #1f2937;
+  color: #f9fafb;
+}
+
+/* Dark mode neumorphic shadows */
+.dark .shadow-neumorphic {
+  box-shadow: 8px 8px 16px #1f2937, -8px -8px 16px #4b5563;
+}
+
+.dark .shadow-neumorphic-hover {
+  box-shadow: 12px 12px 24px #1f2937, -12px -12px 24px #4b5563;
+}
+
+.dark .shadow-neumorphic-pressed {
+  box-shadow: 4px 4px 8px #1f2937, -4px -4px 8px #4b5563;
+}
+
+.dark .shadow-neumorphic-inset {
+  box-shadow: inset 4px 4px 8px #1f2937, inset -4px -4px 8px #4b5563;
+}
+
+.dark .shadow-neumorphic-light {
+  box-shadow: 6px 6px 12px #1f2937, -6px -6px 12px #4b5563;
+}
+
+.dark .shadow-neumorphic-light-pressed {
+  box-shadow: 3px 3px 6px #1f2937, -3px -3px 6px #4b5563;
+}
+
+.dark .shadow-neumorphic-light-inset {
+  box-shadow: inset 3px 3px 6px #1f2937, inset -3px -3px 6px #4b5563;
+}
+
+.dark .shadow-neumorphic-green {
+  box-shadow: 6px 6px 12px #1f2937, -6px -6px 12px #4b5563;
+}
+
+.dark .shadow-neumorphic-green-pressed {
+  box-shadow: 3px 3px 6px #1f2937, -3px -3px 6px #4b5563;
+}
+
+.dark .shadow-neumorphic-green-inset {
+  box-shadow: inset 3px 3px 6px #1f2937, inset -3px -3px 6px #4b5563;
+}
+
+.dark .shadow-neumorphic-red {
+  box-shadow: 6px 6px 12px #1f2937, -6px -6px 12px #4b5563;
+}
+
+.dark .shadow-neumorphic-red-pressed {
+  box-shadow: 3px 3px 6px #1f2937, -3px -3px 6px #4b5563;
+}
+
+.dark .shadow-neumorphic-red-inset {
+  box-shadow: inset 3px 3px 6px #1f2937, inset -3px -3px 6px #4b5563;
+}
+
+/* Dark mode background colors */
+.dark .bg-gray-100 {
+  background-color: #374151;
+}
+
+.dark .bg-gray-50 {
+  background-color: #4b5563;
+}
+
+.dark .bg-white {
+  background-color: #374151;
+}
+
+/* Dark mode text colors */
+.dark .text-gray-800 {
+  color: #f9fafb;
+}
+
+.dark .text-gray-700 {
+  color: #e5e7eb;
+}
+
+.dark .text-gray-600 {
+  color: #d1d5db;
+}
+
+.dark .text-gray-500 {
+  color: #9ca3af;
+}
+
+.dark .text-gray-400 {
+  color: #6b7280;
+}
+
+/* Dark mode borders */
+.dark .border-gray-200 {
+  border-color: #4b5563;
+}
+
+.dark .border-gray-100 {
+  border-color: #374151;
+}
+
+/* Dark mode hover states */
+.dark .hover\\:bg-gray-50:hover {
+  background-color: #4b5563;
+}
+
+/* Dark mode form inputs */
+.dark input,
+.dark textarea,
+.dark select {
+  background-color: #374151;
+  color: #f9fafb;
+}
+
+.dark input::placeholder,
+.dark textarea::placeholder {
+  color: #9ca3af;
+}
